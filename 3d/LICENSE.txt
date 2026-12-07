@@ -1,0 +1,16 @@
+3D anatomy models in this folder (upper_bones.glb, upper_muscles.glb, upper_nerves.glb, upper_names.json)
+
+These files are derivative works (extracted right upper limb, transformed, decimated and converted to glTF)
+of the Z-Anatomy models, which are themselves derived from BodyParts3D.
+
+Attribution:
+ - "Z-Anatomy - The open source atlas of anatomy" (https://www.z-anatomy.com, https://github.com/LluisV/Z-Anatomy)
+   licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+ - "BodyParts3D - The Database Center for Life Science" (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/)
+   licensed under CC BY-SA 2.1 Japan (https://creativecommons.org/licenses/by-sa/2.1/jp/)
+
+Changes made: selected right-side upper-limb bones, muscles and brachial-plexus nerves; applied world
+transforms; re-centered at the right humeral head and scaled to meters; mesh decimation; glTF export.
+
+License of these derivative files: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+Any redistribution or adaptation must give the attribution above and be shared under the same license.
